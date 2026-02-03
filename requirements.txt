@@ -1,0 +1,18 @@
+# Neo4j GraphRAG
+neo4j-graphrag[openai]
+neo4j
+
+# Data Processing
+pandas
+openpyxl
+faker
+
+# LLM
+openai
+
+# Environment
+python-dotenv
+
+# Jupyter
+ipykernel
+jupyter
